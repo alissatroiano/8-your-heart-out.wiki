@@ -8,7 +8,6 @@
 * Adore
 * Sugar
 * Marry
-* Flames
 * Union
 * Unity
 * Revel
@@ -17,12 +16,10 @@
 * Sweet
 * Flame
 * Savor
-* Relish
 * Value
 * Spoon
 * Spoil
 * Dates
-* Kisses
 * Happy
 * Fling
 * Throb
@@ -33,7 +30,6 @@
 * Value
 * Fancy
 * Favor
-* Prefer
 * Rings
 * Roses
 * Candy
